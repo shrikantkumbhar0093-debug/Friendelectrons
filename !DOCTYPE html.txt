@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Friend Electron</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 40px; background: #f5faff; color: #333; }
+    header { text-align: center; }
+    h1 { color: #0077cc; }
+    nav { margin: 20px 0; text-align: center; }
+    nav a { margin: 0 15px; text-decoration: none; color: #0077cc; }
+    section { margin: 40px 0; }
+    footer { text-align: center; margin-top: 50px; font-size: 0.9em; color: #555; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Friend Electron</h1>
+    <p>Electronics made simple for beginners</p>
+  </header>
+
+  <nav>
+    <a href="#learn">Learn</a>
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="learn">
+    <h2>Learn Electronics Basics</h2>
+    <p>Start with circuits, resistors, capacitors, and transistors explained in easy language.</p>
+  </section>
+
+  <section id="projects">
+    <h2>DIY Projects</h2>
+    <p>Try fun experiments like blinking LEDs and buzzers with step‑by‑step guides.</p>
+  </section>
+
+  <section id="about">
+    <h2>About Friend Electron</h2>
+    <p>Our mission is to make electronics approachable and fun for learners worldwide.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: friendelectron@example.com</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Friend Electron</p>
+  </footer>
+</body>
+</html>
